@@ -1,0 +1,46 @@
+video{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    padding: 0px;
+    padding-left: 0px;
+    padding-bottom: 0%;
+    padding-right: 0%;
+    margin-top: -100px;
+    z-index: -1;
+    position: relative;
+}
+.tt{
+    color: white;
+    text-decoration: solid;
+}
+.navb{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding-right: 700px;
+    padding-left: 50px;
+    align-items: center;
+    z-index: 999;
+}
+.bottom{
+    color: white;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.down{
+    margin-top: -200px;
+}
+.pp{
+    font-size: 22px;
+
+}
+.ss{
+    font-size: 50px;
+    font-style: bold;
+}
+.dd{
+    font-size: 17px;
+}
